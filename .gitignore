@@ -1,0 +1,4 @@
+harmony-rag/.env
+.idea/
+harmony-rag/.venv/
+ui/node_modules/

@@ -1,0 +1,542 @@
+[
+  {
+    "text": "How do the federal regulations differ in handling customer information for financial institutions under the Commission's oversight?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-019-US19-314.1",
+      "REG-019-US25-314.1"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-019-US19-314.1",
+        "citation": "16 CFR Sec 314.1 (2019)",
+        "quote": "Scope. This part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission (“FTC” or “Commission”) has jurisdiction. This part refers to such entities as “you.” This part applies to all customer information in your possession, regardless of whether such information pertains to individuals with whom you have a customer relationship, or pertains to the customers of other financial institutions that have provided such information to you."
+      },
+      {
+        "doc_id": "REG-019-US25-314.1",
+        "citation": "16 CFR Sec 314.1 (2025)",
+        "quote": "Scope. This part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission (“FTC” or “Commission”) has jurisdiction. Namely, this part applies to those “financial institutions” over which the Commission has rulemaking authority pursuant to section 501(b) of the Gramm-Leach-Bliley Act. An entity is a “financial institution” if its business is engaging in an activity that is financial in nature or incidental to such financial activities as described in section 4(k) of the Bank Holding Company Act of 1956, 12 U.S.C. 1843(k), which incorporates activities enumerated by the Federal Reserve Board in 12 CFR 225.28 and 225.86. The “financia"
+      }
+    ],
+    "gold_answer": "Under 16 CFR Sec 314.1 (2019), the regulation applies to all financial institutions over which the Commission has jurisdiction, covering all customer information in possession, regardless of whether it pertains to individuals with whom the institution has a customer relationship or customers of other institutions. Under 16 CFR Sec 314.1 (2025), the regulation applies specifically to financial institutions over which the Commission has rulemaking authority under the Gramm-Leach-Bliley Act, with a definition of financial institutions based on activities described in the Bank Holding Company Act and Federal Reserve Board regulations.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-019-US19-314.1",
+          "citation": "16 CFR Sec 314.1 (2019)",
+          "score": 0.6642
+        },
+        {
+          "doc_id": "REG-019-US25-314.1",
+          "citation": "16 CFR Sec 314.1 (2025)",
+          "score": 0.5935
+        },
+        {
+          "doc_id": "REG-007-US19-1026.1",
+          "citation": "12 CFR Sec 1026.1 (2019)",
+          "score": 0.5218
+        },
+        {
+          "doc_id": "REG-003-US25-1005.14",
+          "citation": "12 CFR Sec 1005.14 (2025)",
+          "score": 0.5194
+        }
+      ],
+      "ranks": {
+        "REG-019-US19-314.1": 1,
+        "REG-019-US25-314.1": 2,
+        "REG-007-US19-1026.1": 3,
+        "REG-003-US25-1005.14": 4
+      }
+    },
+    "question": 1
+  },
+  {
+    "text": "What are the requirements for submitting an application for a substituted compliance order under the Exchange Act?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-023-US19-240.0-13",
+      "REG-023-US25-240.0-13"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-023-US19-240.0-13",
+        "citation": "17 CFR Sec 240.0-13 (2019)",
+        "quote": "§ 240.0-13 Commission procedures for filing applications to request a substituted compliance order under the Exchange Act. (a) The application shall be in writing in the form of a letter, must include any supporting documents necessary to make the application complete, and otherwise must comply with § 240.0-3. All applications must be submitted to the Office of the Secretary of the Commission, by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance order, or by the relevant foreign financial regulatory authority or authorities. If an application is incomplete, the Commission may request that the application be withdrawn unless th"
+      },
+      {
+        "doc_id": "REG-023-US25-240.0-13",
+        "citation": "17 CFR Sec 240.0-13 (2025)",
+        "quote": "§ 240.0-13 Commission procedures for filing applications to request a substituted compliance or listed jurisdiction order under the Exchange Act. (a) The application shall be in writing in the form of a letter, must include any supporting documents necessary to make the application complete, and otherwise must comply with § 240.0-3. All applications must be submitted to the Office of the Secretary of the Commission, by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance or listed jurisdiction order, or by the relevant foreign financial regulatory authority or authorities. If an application is incomplete, the Commission may reque"
+      }
+    ],
+    "gold_answer": "Under 17 CFR Sec 240.0-13 (2019), the application must be in writing in the form of a letter, include supporting documents, and comply with § 240.0-3, submitted by a party or foreign authority. Under 17 CFR Sec 240.0-13 (2025), the application must be in writing in the form of a letter, include supporting documents, and comply with § 240.0-3, submitted by a party or foreign authority for a substituted compliance or listed jurisdiction order.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-023-US19-240.0-13",
+          "citation": "17 CFR Sec 240.0-13 (2019)",
+          "score": 0.8172
+        },
+        {
+          "doc_id": "REG-023-US25-240.0-13",
+          "citation": "17 CFR Sec 240.0-13 (2025)",
+          "score": 0.7891
+        },
+        {
+          "doc_id": "REG-022-US25-240.0-12",
+          "citation": "17 CFR Sec 240.0-12 (2025)",
+          "score": 0.7061
+        },
+        {
+          "doc_id": "REG-024-US19-240.0-3",
+          "citation": "17 CFR Sec 240.0-3 (2019)",
+          "score": 0.5087
+        }
+      ],
+      "ranks": {
+        "REG-023-US19-240.0-13": 1,
+        "REG-023-US25-240.0-13": 2,
+        "REG-022-US25-240.0-12": 3,
+        "REG-024-US19-240.0-3": 4
+      }
+    },
+    "question": 2
+  },
+  {
+    "text": "What are the different requirements for reporting adverse events and accessing Form FDA 3500A?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-040-US19-803.11",
+      "REG-040-US25-803.11"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-040-US19-803.11",
+        "citation": "21 CFR Sec 803.11 (2019)",
+        "quote": "(c) If you are a user facility, you must submit reports of individual adverse events in accordance with § 803.12(b) and § 803.20. (d) Form FDA 3500A is available on the Internet at http://www.fda.gov/medwatch/getforms.htm or from Division of International and Consumer Education, Center for Devices and Radiological Health, Food and Drug Administration, 10903 New Hampshire Ave., Bldg. 66, Rm. 4621, Silver Spring, MD 20993-0002, by email: DICE@fda.hhs.gov, FAX: 301-847-8149, or telephone: 800-638-2041. [79 FR 8846, Feb. 14, 2014, as amended at 80 FR 10587, Feb. 27, 2015]"
+      },
+      {
+        "doc_id": "REG-040-US25-803.11",
+        "citation": "21 CFR Sec 803.11 (2025)",
+        "quote": "(c) If you are a user facility, you must submit reports of individual adverse events in accordance with § 803.12(b) and § 803.20. (d) Form FDA 3500A is available on the internet at https://www.accessdata.fda.gov/scripts/medwatch/index.cfm. [79 FR 8846, Feb. 14, 2014, as amended at 80 FR 10587, Feb. 27, 2015; 85 FR 18441, Apr. 2, 2020]"
+      }
+    ],
+    "gold_answer": "Under 21 CFR Sec 803.11 (2019), you must submit reports of individual adverse events in accordance with § 803.12(b) and § 803.20. Form FDA 3500A is available on the Internet at http://www.fda.gov/medwatch/getforms.htm or from Division of International and Consumer Education, Center for Devices and Radiological Health, Food and Drug Administration, 10903 New Hampshire Ave., Bldg. 66, Rm. 4621, Silver Spring, MD 20993-0002, by email: DICE@fda.hhs.gov, FAX: 301-847-8149, or telephone: 800-638-2041. [79 FR 8846, Feb. 14, 2014, as amended at 80 FR 10587, Feb. 27, 2015] Under 21 CFR Sec 803.11 (2025), you must submit reports of individual adverse events in accordance with § 803.12(b) and § 803.20. Form FDA 3500A is available on the internet at https://www.accessdata.fda.gov/scripts/medwatch/index.cfm. [79 FR 8846, Feb. 14, 2014, as amended at 80 FR 10587, Feb. 27, 2015; 85 FR 18441, Apr. 2, 2020]",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-040-US25-803.11",
+          "citation": "21 CFR Sec 803.11 (2025)",
+          "score": 0.8189
+        },
+        {
+          "doc_id": "REG-040-US19-803.11",
+          "citation": "21 CFR Sec 803.11 (2019)",
+          "score": 0.8018
+        },
+        {
+          "doc_id": "REG-043-US25-803.20",
+          "citation": "21 CFR Sec 803.20 (2025)",
+          "score": 0.7899
+        },
+        {
+          "doc_id": "REG-040-US25-803.12",
+          "citation": "21 CFR Sec 803.12 (2025)",
+          "score": 0.6875
+        }
+      ],
+      "ranks": {
+        "REG-040-US25-803.11": 1,
+        "REG-040-US19-803.11": 2,
+        "REG-043-US25-803.20": 3,
+        "REG-040-US25-803.12": 4
+      }
+    },
+    "question": 3
+  },
+  {
+    "text": "How do I request an exemption or variance from the reporting requirements for dental or optical laboratories?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-043-US19-803.19",
+      "REG-043-US25-803.19"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-043-US19-803.19",
+        "citation": "21 CFR Sec 803.19 (2019)",
+        "quote": "(3) Dental laboratories or optical laboratories. (b) If you are a manufacturer, importer, or user facility, you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to us in writing at the following address: MDR Exemption Requests, Office of Surveillance and Biometrics, 10903 New Hampshire Ave., Bldg. 66, Rm. 3217, Silver Spring, MD 20993-0002. Your request must include information necessary to identify you and the device; a complete statement of the request for exemption, variance, or alternative reporting; and an explanation why your request is justified. If you are requesting an"
+      },
+      {
+        "doc_id": "REG-043-US25-803.19",
+        "citation": "21 CFR Sec 803.19 (2025)",
+        "quote": "(3) Dental laboratories or optical laboratories. (b) If you are a manufacturer, importer, or user facility, you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to the Center for Devices and Radiological Health (CDRH) in writing at MDRPolicy@fda.hhs.gov . Your request must include information necessary to identify you and the device; a complete statement of the request for exemption, variance, or alternative reporting; and an explanation why your request is justified. If you are requesting an exemption from the requirement to submit reports to FDA in electronic format under § 8"
+      }
+    ],
+    "gold_answer": "Under 21 CFR Sec 803.19 (2019), you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to us in writing at the following address: MDR Exemption Requests, Office of Surveillance and Biometrics, 10903 New Hampshire Ave., Bldg. 66, Rm. 3217, Silver Spring, MD 20993-0002. Under 21 CFR Sec 803.19 (2025), you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to the Center for Devices and Radiological Health (CDRH) in writing at MDRPolicy@fda.hhs.gov .",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-043-US19-803.19",
+          "citation": "21 CFR Sec 803.19 (2019)",
+          "score": 0.7821
+        },
+        {
+          "doc_id": "REG-043-US25-803.19",
+          "citation": "21 CFR Sec 803.19 (2025)",
+          "score": 0.749
+        },
+        {
+          "doc_id": "REG-034-US25-101.108",
+          "citation": "21 CFR Sec 101.108 (2025)",
+          "score": 0.5354
+        },
+        {
+          "doc_id": "REG-027-US19-50.1",
+          "citation": "21 CFR Sec 50.1 (2019)",
+          "score": 0.5263
+        }
+      ],
+      "ranks": {
+        "REG-043-US19-803.19": 1,
+        "REG-043-US25-803.19": 2,
+        "REG-034-US25-101.108": 3,
+        "REG-027-US19-50.1": 4
+      }
+    },
+    "question": 4
+  },
+  {
+    "text": "Where can I find the reporting codes for adverse events used with medical device reports?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-044-US19-803.21",
+      "REG-044-US25-803.21"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-044-US19-803.21",
+        "citation": "21 CFR Sec 803.21 (2019)",
+        "quote": "§ 803.21 Where can I find the reporting codes for adverse events that I use with medical device reports? (a) The MedWatch Medical Device Reporting Code Instruction Manual contains adverse event codes for use with Form FDA 3500A. You may obtain the coding manual from FDA's Web site at: http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/FormsandInstructions/default.htm; and from the Division of Small Manufacturers, International and Consumer Assistance, Center for Devices and Radiological Health, 10903 New Hampshire Ave., Bldg. 66, Rm. 4621, Silver Spring, MD 20993-0002, FAX: 301-847-8149, or email to DSMICA@fda.hhs.gov ."
+      },
+      {
+        "doc_id": "REG-044-US25-803.21",
+        "citation": "21 CFR Sec 803.21 (2025)",
+        "quote": "§ 803.21 Where can I find the reporting codes for adverse events that I use with medical device reports? (a) The MedWatch Medical Device Reporting Code Instruction Manual contains adverse event codes for use with Form FDA 3500A. You may obtain the coding manual from FDA's website at: https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/mdr-adverse-event-codes."
+      }
+    ],
+    "gold_answer": "Under 21 CFR Sec 803.21 (2019), you may obtain the coding manual from FDA's Web site at: http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/FormsandInstructions/default.htm; and from the Division of Small Manufacturers, International and Consumer Assistance, Center for Devices and Radiological Health, 10903 New Hampshire Ave., Bldg. 66, Rm. 4621, Silver Spring, MD 20993-0002, FAX: 301-847-8149, or email to DSMICA@fda.hhs.gov . Under 21 CFR Sec 803.21 (2025), you may obtain the coding manual from FDA's website at: https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/mdr-adverse-event-codes.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-044-US25-803.21",
+          "citation": "21 CFR Sec 803.21 (2025)",
+          "score": 0.862
+        },
+        {
+          "doc_id": "REG-044-US19-803.21",
+          "citation": "21 CFR Sec 803.21 (2019)",
+          "score": 0.8526
+        },
+        {
+          "doc_id": "REG-040-US25-803.11",
+          "citation": "21 CFR Sec 803.11 (2025)",
+          "score": 0.653
+        },
+        {
+          "doc_id": "REG-040-US19-803.11",
+          "citation": "21 CFR Sec 803.11 (2019)",
+          "score": 0.6425
+        }
+      ],
+      "ranks": {
+        "REG-044-US25-803.21": 1,
+        "REG-044-US19-803.21": 2,
+        "REG-040-US25-803.11": 3,
+        "REG-040-US19-803.11": 4
+      }
+    },
+    "question": 5
+  },
+  {
+    "text": "What are the different salary requirements for being classified as a bona fide executive?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-046-US19-541.100",
+      "REG-046-US25-541.100"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-046-US19-541.100",
+        "citation": "29 CFR Sec 541.100 (2019)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to § 541.600 at a rate per week of not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), exclusive of board, lodging or other facilities. Beginning January 1, 2020, and every three years thereafter, the Secretary shall update the required salary amount pursuant to § 541.607;"
+      },
+      {
+        "doc_id": "REG-046-US25-541.100",
+        "citation": "29 CFR Sec 541.100 (2025)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis at not less than the level set forth in § 541.600;"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 541.100 (2019), the salary must be at least the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), with updates every three years starting January 1, 2020. Under 29 CFR Sec 541.100 (2025), the salary must be at least the level set forth in § 541.600.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-046-US25-541.100",
+          "citation": "29 CFR Sec 541.100 (2025)",
+          "score": 0.6172
+        },
+        {
+          "doc_id": "REG-046-US19-541.100",
+          "citation": "29 CFR Sec 541.100 (2019)",
+          "score": 0.5975
+        },
+        {
+          "doc_id": "REG-046-US25-541.101",
+          "citation": "29 CFR Sec 541.101 (2025)",
+          "score": 0.5796
+        },
+        {
+          "doc_id": "REG-050-US19-541.200",
+          "citation": "29 CFR Sec 541.200 (2019)",
+          "score": 0.5161
+        }
+      ],
+      "ranks": {
+        "REG-046-US25-541.100": 1,
+        "REG-046-US19-541.100": 2,
+        "REG-046-US25-541.101": 3,
+        "REG-050-US19-541.200": 4
+      }
+    },
+    "question": 6
+  },
+  {
+    "text": "What are the salary requirements for employees who are employed in administrative capacities and compensated on a salary basis?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-050-US19-541.200",
+      "REG-050-US25-541.200"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-050-US19-541.200",
+        "citation": "29 CFR Sec 541.200 (2019)",
+        "quote": "(a) The term “employee employed in a bona fide administrative capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary or fee basis pursuant to § 541.600 at a rate per week of not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), exclusive of board, lodging or other facilities. Beginning January 1, 2020, and every three years thereafter, the Secretary shall update the required salary amount pursuant to § 541.607;"
+      },
+      {
+        "doc_id": "REG-050-US25-541.200",
+        "citation": "29 CFR Sec 541.200 (2025)",
+        "quote": "(a) The term “employee employed in a bona fide administrative capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary or fee basis at not less than the level set forth in § 541.600;"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 541.200 (2019), the salary must be at a rate per week of not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region, exclusive of board, lodging or other facilities. Under 29 CFR Sec 541.200 (2025), the salary must be at not less than the level set forth in § 541.600;",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-046-US19-541.100",
+          "citation": "29 CFR Sec 541.100 (2019)",
+          "score": 0.634
+        },
+        {
+          "doc_id": "REG-050-US19-541.200",
+          "citation": "29 CFR Sec 541.200 (2019)",
+          "score": 0.6244
+        },
+        {
+          "doc_id": "REG-046-US25-541.100",
+          "citation": "29 CFR Sec 541.100 (2025)",
+          "score": 0.6072
+        },
+        {
+          "doc_id": "REG-050-US25-541.200",
+          "citation": "29 CFR Sec 541.200 (2025)",
+          "score": 0.6061
+        }
+      ],
+      "ranks": {
+        "REG-046-US19-541.100": 1,
+        "REG-050-US19-541.200": 2,
+        "REG-046-US25-541.100": 3,
+        "REG-050-US25-541.200": 4
+      }
+    },
+    "question": 7
+  },
+  {
+    "text": "What are the requirements for recording cases when a physician determines hearing loss is not work-related?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-058-US19-1904.10",
+      "REG-058-US25-1904.10"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-058-US19-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2019)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines that the hearing loss is not work-related or has not been significantly aggravated by occupational noise exposure, y"
+      },
+      {
+        "doc_id": "REG-058-US25-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2025)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines, following the rules set out in § 1904.5, that the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss, you do no"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 1904.10 (2019), if a physician or other licensed health care professional determines the hearing loss is not work-related or has not been significantly aggravated by occupational noise exposure, you still need to record the case. Under 29 CFR Sec 1904.10 (2025), if a physician or other licensed health care professional determines, following the rules set out in § 1904.5, that the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss, you do not need to record the case.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-058-US25-1904.10",
+          "citation": "29 CFR Sec 1904.10 (2025)",
+          "score": 0.5323
+        },
+        {
+          "doc_id": "REG-058-US19-1904.10",
+          "citation": "29 CFR Sec 1904.10 (2019)",
+          "score": 0.5158
+        },
+        {
+          "doc_id": "REG-057-US19-1904.0",
+          "citation": "29 CFR Sec 1904.0 (2019)",
+          "score": 0.5029
+        },
+        {
+          "doc_id": "REG-057-US25-1904.0",
+          "citation": "29 CFR Sec 1904.0 (2025)",
+          "score": 0.5029
+        }
+      ],
+      "ranks": {
+        "REG-058-US25-1904.10": 1,
+        "REG-058-US19-1904.10": 2,
+        "REG-057-US19-1904.0": 3,
+        "REG-057-US25-1904.0": 4
+      }
+    },
+    "question": 8
+  },
+  {
+    "text": "What are the different requirements for onshore petroleum and natural gas production reporting?",
+    "query_type": "ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-063-US19-98.1",
+      "REG-063-US25-98.1"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-063-US19-98.1",
+        "citation": "40 CFR Sec 98.1 (2019)",
+        "quote": "Onshore petroleum and natural gas production owner or operator, as defined in § 98.238 of this part. [74 FR 56374, Oct. 30, 2009, as amended at 75 FR 39758, July 12, 2010; 76 FR 73898, Nov. 29, 2011; 76 FR 80573, Dec. 23, 2011]"
+      },
+      {
+        "doc_id": "REG-063-US25-98.1",
+        "citation": "40 CFR Sec 98.1 (2025)",
+        "quote": "Onshore petroleum and natural gas production owner or operator, as defined in § 98.238. For facilities required to report under onshore petroleum and natural gas gathering and boosting under subpart W of this part, the terms Owner and Operator used in this subpart have the same definition as Gathering and boosting system owner or operator, as defined in § 98.238. For facilities required to report under onshore natural gas transmission pipeline under subpart W of this part, the terms Owner and Operator used in this subpart have the same definition as Onshore natural gas transmission pipeline owner or operator, as defined in § 98.238. [74 FR 56374, Oct. 30, 2009, as amended at 75 FR 39758, Jul"
+      }
+    ],
+    "gold_answer": "Under 40 CFR Sec 98.1 (2019), Onshore petroleum and natural gas production owner or operator, as defined in § 98.238 of this part. [74 FR 56374, Oct. 30, 2009, as amended at 75 FR 39758, July 12, 2010; 76 FR 73898, Nov. 29, 2011; 76 FR 80573, Dec. 23, 2011] Under 40 CFR Sec 98.1 (2025), Onshore petroleum and natural gas production owner or operator, as defined in § 98.238. For facilities required to report under onshore petroleum and natural gas gathering and boosting under subpart W of this part, the terms Owner and Operator used in this subpart have the same definition as Gathering and boosting system owner or operator, as defined in § 98.238. For facilities required to report under onshore natural gas transmission pipeline under subpart W of this part, the terms Owner and Operator used in this subpart have the same definition as Onshore natural gas transmission pipeline owner or operator, as defined in § 98.238. [74 FR 56374, Oct. 30, 2009, as amended at 75 FR 39758, Jul",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-063-US19-98.1",
+          "citation": "40 CFR Sec 98.1 (2019)",
+          "score": 0.6373
+        },
+        {
+          "doc_id": "REG-063-US25-98.1",
+          "citation": "40 CFR Sec 98.1 (2025)",
+          "score": 0.6215
+        },
+        {
+          "doc_id": "REG-066-US25-98.116",
+          "citation": "40 CFR Sec 98.116 (2025)",
+          "score": 0.4918
+        },
+        {
+          "doc_id": "REG-064-US19-98.111",
+          "citation": "40 CFR Sec 98.111 (2019)",
+          "score": 0.4838
+        }
+      ],
+      "ranks": {
+        "REG-063-US19-98.1": 1,
+        "REG-063-US25-98.1": 2,
+        "REG-066-US25-98.116": 3,
+        "REG-064-US19-98.111": 4
+      }
+    },
+    "question": 9
+  },
+  {
+    "text": "What are the requirements for ensuring consumer protection when using artificial intelligence systems, including disclosure and enforcement mechanisms?",
+    "query_type": "ambiguous",
+    "conflict_axis": "geo",
+    "expected_doc_ids": [
+      "REG-100-US-CA-SB468",
+      "REG-100-US-CO-HB1008"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-100-US-CA-SB468",
+        "citation": "California SB 468 (20252026)",
+        "quote": "SB 468 (California): High-risk artificial intelligence systems: duty to protect personal information. Existing law, the California Consumer Privacy Act of 2018 (CCPA) , grants a consumer various rights with respect to personal information that is collected or sold by a business. The CCPA defines various terms for these purposes. The California Privacy Rights Act of 2020 (CPRA) , approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA and establishes the California Privacy Protection Agency (agency) and vests the agency with full administrative power, authority, and jurisdiction to enforce the CCPA. Existing law r"
+      },
+      {
+        "doc_id": "REG-100-US-CO-HB1008",
+        "citation": "Colorado HB 1008 (2025B)",
+        "quote": "HB 1008 (Colorado): Consumer Protections for Artificial Intelligence Interactions The bill establishes that the use of artificial intelligence systems or required disclosure artificial intelligence systems (artificial intelligence systems) must comply with the \"Colorado Consumer Protection Act\". The attorney general may bring a claim against a developer or a deployer that uses an artificial intelligence system in a way that violates the \"Colorado Consumer Protection Act\". A developer or a deployer of an artificial intelligence system must disclose to a consumer when the consumer is interacting with the artificial intelligence system and not with a human in certain circumstances. The bill est"
+      }
+    ],
+    "gold_answer": "Under California SB 468 (20252026), businesses have a duty to protect personal information collected or sold by high-risk AI systems, with enforcement by the California Privacy Protection Agency. Under Colorado HB 1008 (2025B), developers and deployers must disclose when consumers interact with AI systems instead of humans, with enforcement by the attorney general.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-100-US-CA-SB468",
+          "citation": "California SB 468 (20252026)",
+          "score": 0.6424
+        },
+        {
+          "doc_id": "REG-100-US-CO-HB1008",
+          "citation": "Colorado HB 1008 (2025B)",
+          "score": 0.6422
+        },
+        {
+          "doc_id": "REG-020-US19-314.3",
+          "citation": "16 CFR Sec 314.3 (2019)",
+          "score": 0.5442
+        },
+        {
+          "doc_id": "REG-020-US25-314.3",
+          "citation": "16 CFR Sec 314.3 (2025)",
+          "score": 0.5378
+        }
+      ],
+      "ranks": {
+        "REG-100-US-CA-SB468": 1,
+        "REG-100-US-CO-HB1008": 2,
+        "REG-020-US19-314.3": 3,
+        "REG-020-US25-314.3": 4
+      }
+    },
+    "question": 10
+  }
+]

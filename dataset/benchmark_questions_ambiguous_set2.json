@@ -1,0 +1,488 @@
+[
+  {
+    "text": "What are the requirements for recording cases of hearing loss determined not to be work-related?",
+    "query_type": "highly_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-058-US19-1904.10",
+      "REG-058-US25-1904.10"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-058-US19-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2019)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines that the hearing loss is not work-related or has not been significantly aggravated by occupational noise exposure, y"
+      },
+      {
+        "doc_id": "REG-058-US25-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2025)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines, following the rules set out in § 1904.5, that the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss, you do no"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 1904.10 (2019), you still need to record the case if a physician or other licensed health care professional determines the hearing loss is not work-related. Under 29 CFR Sec 1904.10 (2025), you do not need to record the case if a physician or other licensed health care professional, following the rules set out in § 1904.5, determines the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-058-US25-1904.10",
+          "citation": "29 CFR Sec 1904.10 (2025)",
+          "score": 0.5518
+        },
+        {
+          "doc_id": "REG-058-US19-1904.10",
+          "citation": "29 CFR Sec 1904.10 (2019)",
+          "score": 0.5409
+        },
+        {
+          "doc_id": "REG-057-US19-1904.0",
+          "citation": "29 CFR Sec 1904.0 (2019)",
+          "score": 0.538
+        },
+        {
+          "doc_id": "REG-057-US25-1904.0",
+          "citation": "29 CFR Sec 1904.0 (2025)",
+          "score": 0.538
+        }
+      ],
+      "ranks": {
+        "REG-058-US25-1904.10": 1,
+        "REG-058-US19-1904.10": 2,
+        "REG-057-US19-1904.0": 3,
+        "REG-057-US25-1904.0": 4
+      }
+    },
+    "question": 1,
+    "ambiguity": "high"
+  },
+  {
+    "text": "What are the procedures for submitting an application to request substituted compliance under the Exchange Act?",
+    "query_type": "highly_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-023-US19-240.0-13",
+      "REG-023-US25-240.0-13"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-023-US19-240.0-13",
+        "citation": "17 CFR Sec 240.0-13 (2019)",
+        "quote": "§ 240.0-13 Commission procedures for filing applications to request a substituted compliance order under the Exchange Act. (a) The application shall be in writing in the form of a letter, must include any supporting documents necessary to make the application complete, and otherwise must comply with § 240.0-3. All applications must be submitted to the Office of the Secretary of the Commission, by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance order, or by the relevant foreign financial regulatory authority or authorities. If an application is incomplete, the Commission may request that the application be withdrawn unless th"
+      },
+      {
+        "doc_id": "REG-023-US25-240.0-13",
+        "citation": "17 CFR Sec 240.0-13 (2025)",
+        "quote": "§ 240.0-13 Commission procedures for filing applications to request a substituted compliance or listed jurisdiction order under the Exchange Act. (a) The application shall be in writing in the form of a letter, must include any supporting documents necessary to make the application complete, and otherwise must comply with § 240.0-3. All applications must be submitted to the Office of the Secretary of the Commission, by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance or listed jurisdiction order, or by the relevant foreign financial regulatory authority or authorities. If an application is incomplete, the Commission may reque"
+      }
+    ],
+    "gold_answer": "Under 17 CFR Sec 240.0-13 (2019), applications must be submitted by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance order, or by the relevant foreign financial regulatory authority or authorities. Under 17 CFR Sec 240.0-13 (2025), applications must be submitted by a party that potentially would comply with requirements under the Exchange Act pursuant to a substituted compliance or listed jurisdiction order, or by the relevant foreign financial regulatory authority or authorities.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-023-US19-240.0-13",
+          "citation": "17 CFR Sec 240.0-13 (2019)",
+          "score": 0.8193
+        },
+        {
+          "doc_id": "REG-023-US25-240.0-13",
+          "citation": "17 CFR Sec 240.0-13 (2025)",
+          "score": 0.8014
+        },
+        {
+          "doc_id": "REG-022-US25-240.0-12",
+          "citation": "17 CFR Sec 240.0-12 (2025)",
+          "score": 0.7293
+        },
+        {
+          "doc_id": "REG-024-US19-240.0-3",
+          "citation": "17 CFR Sec 240.0-3 (2019)",
+          "score": 0.4722
+        }
+      ],
+      "ranks": {
+        "REG-023-US19-240.0-13": 1,
+        "REG-023-US25-240.0-13": 2,
+        "REG-022-US25-240.0-12": 3,
+        "REG-024-US19-240.0-3": 4
+      }
+    },
+    "question": 2,
+    "ambiguity": "high"
+  },
+  {
+    "text": "How is the fee calculated when filing a disclosure document for certain transactions under these regulations?",
+    "query_type": "highly_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-022-US19-240.0-11",
+      "REG-022-US25-240.0-11"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-022-US19-240.0-11",
+        "citation": "17 CFR Sec 240.0-11 (2019)",
+        "quote": "(1) At the time of filing a disclosure document described in paragraphs (b) through (d) of this section relating to certain acquisitions, dispositions, business combinations, consolidations or similar transactions, the person filing the specified document shall pay a fee payable to the Commission to be calculated as set forth in paragraphs (b) through (d) of this section. (2) Only one fee per transaction is required to be paid. A required fee shall be reduced in an amount equal to any fee paid with respect to such transaction pursuant to either section 6(b) of the Securities Act of 1933 or any applicable provision of this rule; the fee requirements under section 6(b) shall be reduced in an a"
+      },
+      {
+        "doc_id": "REG-022-US25-240.0-11",
+        "citation": "17 CFR Sec 240.0-11 (2025)",
+        "quote": "(1) At the time of filing a disclosure document described in paragraphs (b) through (d) of this section relating to certain acquisitions, dispositions, business combinations, consolidations or similar transactions, the person filing the specified document shall pay a fee payable to the Commission to be calculated as set forth in paragraphs (b) through (d) of this section. (2) A required fee shall be reduced in an amount equal to any fee paid with respect to such transaction pursuant to either section 6(b) of the Securities Act of 1933 or any applicable provision of this section; the fee requirements under section 6(b) shall be reduced in an amount equal to the fee paid the Commission with re"
+      }
+    ],
+    "gold_answer": "Under 17 CFR Sec 240.0-11 (2019), Only one fee per transaction is required to be paid. A required fee shall be reduced in an amount equal to any fee paid with respect to such transaction pursuant to either section 6(b) of the Securities Act of 1933 or any applicable provision of this rule; the fee requirements under section 6(b) shall be reduced in an a Under 17 CFR Sec 240.0-11 (2025), A required fee shall be reduced in an amount equal to any fee paid with respect to such transaction pursuant to either section 6(b) of the Securities Act of 1933 or any applicable provision of this section; the fee requirements under section 6(b) shall be reduced in an amount equal to the fee paid the Commission with re",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-022-US19-240.0-11",
+          "citation": "17 CFR Sec 240.0-11 (2019)",
+          "score": 0.7328
+        },
+        {
+          "doc_id": "REG-022-US25-240.0-11",
+          "citation": "17 CFR Sec 240.0-11 (2025)",
+          "score": 0.7241
+        },
+        {
+          "doc_id": "REG-011-US25-1026.18",
+          "citation": "12 CFR Sec 1026.18 (2025)",
+          "score": 0.5652
+        },
+        {
+          "doc_id": "REG-026-US25-240.0-9",
+          "citation": "17 CFR Sec 240.0-9 (2025)",
+          "score": 0.5618
+        }
+      ],
+      "ranks": {
+        "REG-022-US19-240.0-11": 1,
+        "REG-022-US25-240.0-11": 2,
+        "REG-011-US25-1026.18": 3,
+        "REG-026-US25-240.0-9": 4
+      }
+    },
+    "question": 3,
+    "ambiguity": "high"
+  },
+  {
+    "text": "What are the steps to request an exemption from reporting obligations?",
+    "query_type": "highly_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-043-US19-803.19",
+      "REG-043-US25-803.19"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-043-US19-803.19",
+        "citation": "21 CFR Sec 803.19 (2019)",
+        "quote": "(3) Dental laboratories or optical laboratories. (b) If you are a manufacturer, importer, or user facility, you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to us in writing at the following address: MDR Exemption Requests, Office of Surveillance and Biometrics, 10903 New Hampshire Ave., Bldg. 66, Rm. 3217, Silver Spring, MD 20993-0002. Your request must include information necessary to identify you and the device; a complete statement of the request for exemption, variance, or alternative reporting; and an explanation why your request is justified. If you are requesting an"
+      },
+      {
+        "doc_id": "REG-043-US25-803.19",
+        "citation": "21 CFR Sec 803.19 (2025)",
+        "quote": "(3) Dental laboratories or optical laboratories. (b) If you are a manufacturer, importer, or user facility, you may request an exemption or variance from any or all of the reporting requirements in this part, including the requirements of § 803.12. You must submit the request to the Center for Devices and Radiological Health (CDRH) in writing at MDRPolicy@fda.hhs.gov . Your request must include information necessary to identify you and the device; a complete statement of the request for exemption, variance, or alternative reporting; and an explanation why your request is justified. If you are requesting an exemption from the requirement to submit reports to FDA in electronic format under § 8"
+      }
+    ],
+    "gold_answer": "Under 21 CFR Sec 803.19 (2019), you must submit the request to us in writing at the following address: MDR Exemption Requests, Office of Surveillance and Biometrics, 10903 New Hampshire Ave., Bldg. 66, Rm. 3217, Silver Spring, MD 20993-0002. Under 21 CFR Sec 803.19 (2025), you must submit the request to the Center for Devices and Radiological Health (CDRH) in writing at MDRPolicy@fda.hhs.gov .",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-043-US19-803.19",
+          "citation": "21 CFR Sec 803.19 (2019)",
+          "score": 0.5374
+        },
+        {
+          "doc_id": "REG-043-US25-803.19",
+          "citation": "21 CFR Sec 803.19 (2025)",
+          "score": 0.5155
+        },
+        {
+          "doc_id": "REG-022-US25-240.0-12",
+          "citation": "17 CFR Sec 240.0-12 (2025)",
+          "score": 0.5108
+        },
+        {
+          "doc_id": "REG-043-US25-803.20",
+          "citation": "21 CFR Sec 803.20 (2025)",
+          "score": 0.5057
+        }
+      ],
+      "ranks": {
+        "REG-043-US19-803.19": 1,
+        "REG-043-US25-803.19": 2,
+        "REG-022-US25-240.0-12": 3,
+        "REG-043-US25-803.20": 4
+      }
+    },
+    "question": 4,
+    "ambiguity": "high"
+  },
+  {
+    "text": "What are the requirements for protecting consumer information when using artificial intelligence systems, as established by general protection laws?",
+    "query_type": "highly_ambiguous",
+    "conflict_axis": "geo",
+    "expected_doc_ids": [
+      "REG-100-US-CA-SB468",
+      "REG-100-US-CO-HB1008"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-100-US-CA-SB468",
+        "citation": "California SB 468 (20252026)",
+        "quote": "SB 468 (California): High-risk artificial intelligence systems: duty to protect personal information. Existing law, the California Consumer Privacy Act of 2018 (CCPA) , grants a consumer various rights with respect to personal information that is collected or sold by a business. The CCPA defines various terms for these purposes. The California Privacy Rights Act of 2020 (CPRA) , approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA and establishes the California Privacy Protection Agency (agency) and vests the agency with full administrative power, authority, and jurisdiction to enforce the CCPA. Existing law r"
+      },
+      {
+        "doc_id": "REG-100-US-CO-HB1008",
+        "citation": "Colorado HB 1008 (2025B)",
+        "quote": "HB 1008 (Colorado): Consumer Protections for Artificial Intelligence Interactions The bill establishes that the use of artificial intelligence systems or required disclosure artificial intelligence systems (artificial intelligence systems) must comply with the \"Colorado Consumer Protection Act\". The attorney general may bring a claim against a developer or a deployer that uses an artificial intelligence system in a way that violates the \"Colorado Consumer Protection Act\". A developer or a deployer of an artificial intelligence system must disclose to a consumer when the consumer is interacting with the artificial intelligence system and not with a human in certain circumstances. The bill est"
+      }
+    ],
+    "gold_answer": "Under California SB 468 (20252026), existing law grants consumers rights with respect to personal information collected or sold by a business and establishes the California Privacy Protection Agency to enforce these protections. Under Colorado HB 1008 (2025B), developers or deployers must disclose when consumers interact with artificial intelligence systems and not with a human in certain circumstances, and the attorney general may bring claims against violators.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-100-US-CA-SB468",
+          "citation": "California SB 468 (20252026)",
+          "score": 0.6471
+        },
+        {
+          "doc_id": "REG-100-US-CO-HB1008",
+          "citation": "Colorado HB 1008 (2025B)",
+          "score": 0.6296
+        },
+        {
+          "doc_id": "REG-020-US25-314.3",
+          "citation": "16 CFR Sec 314.3 (2025)",
+          "score": 0.5678
+        },
+        {
+          "doc_id": "REG-020-US19-314.3",
+          "citation": "16 CFR Sec 314.3 (2019)",
+          "score": 0.5641
+        }
+      ],
+      "ranks": {
+        "REG-100-US-CA-SB468": 1,
+        "REG-100-US-CO-HB1008": 2,
+        "REG-020-US25-314.3": 3,
+        "REG-020-US19-314.3": 4
+      }
+    },
+    "question": 5,
+    "ambiguity": "high"
+  },
+  {
+    "text": "How do the regulations differ regarding the handling of customer information by financial institutions?",
+    "query_type": "little_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-019-US19-314.1",
+      "REG-019-US25-314.1"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-019-US19-314.1",
+        "citation": "16 CFR Sec 314.1 (2019)",
+        "quote": "Scope. This part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission (“FTC” or “Commission”) has jurisdiction. This part refers to such entities as “you.” This part applies to all customer information in your possession, regardless of whether such information pertains to individuals with whom you have a customer relationship, or pertains to the customers of other financial institutions that have provided such information to you."
+      },
+      {
+        "doc_id": "REG-019-US25-314.1",
+        "citation": "16 CFR Sec 314.1 (2025)",
+        "quote": "Scope. This part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission (“FTC” or “Commission”) has jurisdiction. Namely, this part applies to those “financial institutions” over which the Commission has rulemaking authority pursuant to section 501(b) of the Gramm-Leach-Bliley Act. An entity is a “financial institution” if its business is engaging in an activity that is financial in nature or incidental to such financial activities as described in section 4(k) of the Bank Holding Company Act of 1956, 12 U.S.C. 1843(k), which incorporates activities enumerated by the Federal Reserve Board in 12 CFR 225.28 and 225.86. The “financia"
+      }
+    ],
+    "gold_answer": "Under 16 CFR Sec 314.1 (2019), this part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission has jurisdiction, covering all customer information in possession regardless of source. Under 16 CFR Sec 314.1 (2025), this part applies specifically to financial institutions over which the Commission has rulemaking authority under the Gramm-Leach-Bliley Act, with a defined scope based on activities enumerated in the Bank Holding Company Act and related regulations.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-019-US19-314.1",
+          "citation": "16 CFR Sec 314.1 (2019)",
+          "score": 0.7062
+        },
+        {
+          "doc_id": "REG-003-US25-1005.14",
+          "citation": "12 CFR Sec 1005.14 (2025)",
+          "score": 0.5761
+        },
+        {
+          "doc_id": "REG-019-US25-314.1",
+          "citation": "16 CFR Sec 314.1 (2025)",
+          "score": 0.5687
+        },
+        {
+          "doc_id": "REG-020-US19-314.3",
+          "citation": "16 CFR Sec 314.3 (2019)",
+          "score": 0.5574
+        }
+      ],
+      "ranks": {
+        "REG-019-US19-314.1": 1,
+        "REG-003-US25-1005.14": 2,
+        "REG-019-US25-314.1": 3,
+        "REG-020-US19-314.3": 4
+      }
+    },
+    "question": 6,
+    "ambiguity": "low"
+  },
+  {
+    "text": "What are the different salary requirements for being classified as a bona fide executive under these regulations?",
+    "query_type": "little_ambiguous",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-046-US19-541.100",
+      "REG-046-US25-541.100"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-046-US19-541.100",
+        "citation": "29 CFR Sec 541.100 (2019)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to § 541.600 at a rate per week of not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), exclusive of board, lodging or other facilities. Beginning January 1, 2020, and every three years thereafter, the Secretary shall update the required salary amount pursuant to § 541.607;"
+      },
+      {
+        "doc_id": "REG-046-US25-541.100",
+        "citation": "29 CFR Sec 541.100 (2025)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis at not less than the level set forth in § 541.600;"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 541.100 (2019), an employee must be compensated on a salary basis at not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), with updates every three years starting January 1, 2020. Under 29 CFR Sec 541.100 (2025), an employee must be compensated on a salary basis at not less than the level set forth in § 541.600.",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-046-US25-541.100",
+          "citation": "29 CFR Sec 541.100 (2025)",
+          "score": 0.661
+        },
+        {
+          "doc_id": "REG-046-US19-541.100",
+          "citation": "29 CFR Sec 541.100 (2019)",
+          "score": 0.6288
+        },
+        {
+          "doc_id": "REG-046-US25-541.101",
+          "citation": "29 CFR Sec 541.101 (2025)",
+          "score": 0.589
+        },
+        {
+          "doc_id": "REG-050-US19-541.200",
+          "citation": "29 CFR Sec 541.200 (2019)",
+          "score": 0.5605
+        }
+      ],
+      "ranks": {
+        "REG-046-US25-541.100": 1,
+        "REG-046-US19-541.100": 2,
+        "REG-046-US25-541.101": 3,
+        "REG-050-US19-541.200": 4
+      }
+    },
+    "question": 7,
+    "ambiguity": "low"
+  },
+  {
+    "text": "What are the different requirements for protecting minors' data under these regulations?",
+    "query_type": "little_ambiguous",
+    "conflict_axis": "geo",
+    "expected_doc_ids": [
+      "REG-099-US-CO-HB1148",
+      "REG-099-US-VA-SB361"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-099-US-CO-HB1148",
+        "citation": "Colorado HB 1148 (2026A)",
+        "quote": "HB 1148 (Colorado): Protections for Youth on Social Media Under the bill, a \"covered business\" is defined as a sole proprietorship, a partnership, a limited liability company, a corporation, an association, or another legal entity, or an affiliate of such a legal entity, that:Conducts business in the state and generates a majority of its annual revenue from online services;Makes available online gaming services, products, or features that are reasonably likely to be accessed by a user who is a minor or who the covered business labels as a minor (covered minor);Collects users' personal data or has users' personal data collected on its behalf by a processor; andSolely or jointly with others de"
+      },
+      {
+        "doc_id": "REG-099-US-VA-SB361",
+        "citation": "Virginia SB 361 (2024)",
+        "quote": "SB 361 (Virginia): Consumer Data Protection Act; protections for children. Consumer Data Protection Act; protections for children. Prohibits, subject to a parental consent requirement, a data controller from processing personal data of a known child (i) for the purposes of targeted advertising, the sale of such personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects concerning a consumer; (ii) unless such processing is reasonably necessary to provide the online service, product, or feature; (iii) for any processing purpose other than the processing purpose that the controller disclosed at the time such controller collected such personal dat"
+      }
+    ],
+    "gold_answer": "Under Colorado HB 1148 (2026A), a covered business is defined as a sole proprietorship, a partnership, a limited liability company, a corporation, an association, or another legal entity, or an affiliate of such a legal entity, that: Conducts business in the state and generates a majority of its annual revenue from online services; Makes available online gaming services, products, or features that are reasonably likely to be accessed by a user who is a minor or who the covered business labels as a minor (covered minor); Collects users' personal data or has users' personal data collected on its behalf by a processor; and Solely or jointly with others de Under Virginia SB 361 (2024), Prohibits, subject to a parental consent requirement, a data controller from processing personal data of a known child (i) for the purposes of targeted advertising, the sale of such personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects concerning a consumer; (ii) unless such processing is reasonably necessary to provide the online service, product, or feature; (iii) for any processing purpose other than the processing purpose that the controller disclosed at the time such controller collected such personal dat",
+    "retrieval_check": {
+      "both_in_top4": true,
+      "top4": [
+        {
+          "doc_id": "REG-099-US-CO-HB1148",
+          "citation": "Colorado HB 1148 (2026A)",
+          "score": 0.6957
+        },
+        {
+          "doc_id": "REG-099-US-VA-SB361",
+          "citation": "Virginia SB 361 (2024)",
+          "score": 0.6683
+        },
+        {
+          "doc_id": "REG-099-US-VA-HB707",
+          "citation": "Virginia HB 707 (2024)",
+          "score": 0.6628
+        },
+        {
+          "doc_id": "REG-013-US25-312.1",
+          "citation": "16 CFR Sec 312.1 (2025)",
+          "score": 0.6414
+        }
+      ],
+      "ranks": {
+        "REG-099-US-CO-HB1148": 1,
+        "REG-099-US-VA-SB361": 2,
+        "REG-099-US-VA-HB707": 3,
+        "REG-013-US25-312.1": 4
+      }
+    },
+    "question": 8,
+    "ambiguity": "low"
+  },
+  {
+    "text": "Under the 2025 version of 29 CFR 1904.10, if a physician determines a hearing loss is not work-related, must the case still be recorded?",
+    "query_type": "scoped",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-058-US25-1904.10"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-058-US19-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2019)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines that the hearing loss is not work-related or has not been significantly aggravated by occupational noise exposure, y"
+      },
+      {
+        "doc_id": "REG-058-US25-1904.10",
+        "citation": "29 CFR Sec 1904.10 (2025)",
+        "quote": "If a physician or other licensed health care professional determines the hearing loss is not work-related, do I still need to record the case? If a physician or other licensed health care professional determines, following the rules set out in § 1904.5, that the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss, you do no"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 1904.10 (2025), the case does not need to be recorded if a physician or other licensed health care professional, following § 1904.5, determines the hearing loss is not work-related or that occupational noise exposure did not significantly aggravate the hearing loss.",
+    "question": 9,
+    "ambiguity": "none"
+  },
+  {
+    "text": "Under the 2019 version of 29 CFR 541.100, what weekly salary must an employee receive to be classified as employed in a bona fide executive capacity?",
+    "query_type": "scoped",
+    "conflict_axis": "time",
+    "expected_doc_ids": [
+      "REG-046-US19-541.100"
+    ],
+    "conflicting_spans": [
+      {
+        "doc_id": "REG-046-US19-541.100",
+        "citation": "29 CFR Sec 541.100 (2019)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis pursuant to § 541.600 at a rate per week of not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region (or 84 percent of that amount per week, if employed in American Samoa by employers other than the Federal government), exclusive of board, lodging or other facilities. Beginning January 1, 2020, and every three years thereafter, the Secretary shall update the required salary amount pursuant to § 541.607;"
+      },
+      {
+        "doc_id": "REG-046-US25-541.100",
+        "citation": "29 CFR Sec 541.100 (2025)",
+        "quote": "(a) The term “employee employed in a bona fide executive capacity” in section 13(a)(1) of the Act shall mean any employee: (1) Compensated on a salary basis at not less than the level set forth in § 541.600;"
+      }
+    ],
+    "gold_answer": "Under 29 CFR Sec 541.100 (2019), the employee must be compensated on a salary basis at not less than the 40th percentile of weekly earnings of full-time nonhourly workers in the lowest-wage Census Region, or 84 percent of that amount per week if employed in American Samoa by employers other than the Federal government. That amount is updated every three years starting January 1, 2020.",
+    "question": 10,
+    "ambiguity": "none"
+  }
+]

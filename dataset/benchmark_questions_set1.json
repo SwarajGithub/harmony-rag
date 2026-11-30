@@ -1,0 +1,952 @@
+[
+  {
+    "question": 1,
+    "text": "What is the primary objective of Regulation E under the Electronic Fund Transfer Act?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-001-US19-1005.1",
+      "REG-001-US25-1005.1"
+    ],
+    "gold_answer": "The primary objective is the protection of individual consumers engaging in electronic fund transfers and remittance transfers, as established by the Electronic Fund Transfer Act."
+  },
+  {
+    "question": 2,
+    "text": "As a financial institution offering electronic fund transfer services in the United States, what obligations does Regulation E impose under the Electronic Fund Transfer Act (EFTA)?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-001-US25-1005.1"
+    ],
+    "gold_answer": "Under 12 CFR §1005.1 (2025), financial institutions must comply with the EFTA's requirements to protect consumers by establishing rights, liabilities, and responsibilities for electronic fund transfers, including providing notice and disclosures as specified in Regulation E."
+  },
+  {
+    "question": 3,
+    "text": "What are the notice requirements for preauthorized electronic fund transfers to a consumer's account?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-001-US25-1005.10",
+      "REG-002-US19-1005.11"
+    ],
+    "gold_answer": "A financial institution must provide notice to the consumer within two business days of a preauthorized transfer, either through positive notice (confirming the transfer), negative notice (indicating the transfer failed), or a readily available telephone line with the number disclosed in account terms and statements. The institution is exempt from providing notice if the payor gives the consumer positive notice of the transfer."
+  },
+  {
+    "question": 4,
+    "text": "Under the 2019 regulation, what constitutes an 'error' in consumer electronic fund transfers according to the financial institution's procedures?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-002-US19-1005.11"
+    ],
+    "gold_answer": "Under 12 CFR Sec 1005.11 (2019), an 'error' includes: (1) unauthorized transfers, (2) incorrect transfers, (3) omitted transfers from statements, (4) computational/bookkeeping errors, (5) incorrect amounts received, (6) unidentified transfers, and (7) requests for documentation or clarification. It excludes routine balance inquiries, tax records requests, and duplicate document requests."
+  },
+  {
+    "question": 5,
+    "text": "What steps should a financial institution take when a consumer disputes an electronic fund transfer?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-002-US25-1005.11",
+      "REG-002-US25-1005.12"
+    ],
+    "gold_answer": "The financial institution must investigate the dispute within 10 business days, correct any confirmed errors, and provide the consumer with documentation of the investigation and resolution."
+  },
+  {
+    "question": 6,
+    "text": "Under the 2025 regulations, what are the requirements for financial institutions regarding the addition of electronic fund transfer capabilities to credit cards?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-002-US25-1005.12"
+    ],
+    "gold_answer": "Under 12 CFR 1005.12(a)(1)(i), financial institutions must comply with the Electronic Fund Transfer Act and Regulation Z (12 CFR 1026.12) when adding electronic fund transfer capabilities to credit cards."
+  },
+  {
+    "question": 7,
+    "text": "What is the record retention requirement for entities subject to the Act when involved in an enforcement proceeding?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-003-US19-1005.13",
+      "REG-003-US25-1005.13"
+    ],
+    "gold_answer": "Records must be retained until final disposition of the matter, with evidence of compliance retained for at least two years from the date disclosures or actions are required."
+  },
+  {
+    "question": 8,
+    "text": "A person subject to the Act must retain records related to compliance with the Act and this part. How long must they retain such records, and under what circumstances might this retention period be extended?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-003-US25-1005.13"
+    ],
+    "gold_answer": "Under 12 CFR §1005.13(b)(1), persons subject to the Act must retain evidence of compliance for not less than two years from the date disclosures are required or action is taken. Retention must continue until final disposition of any enforcement proceeding under sections 910, 916, or 917(a) of the Act."
+  },
+  {
+    "question": 9,
+    "text": "What are the obligations of a service provider that offers access to a consumer's account without holding it?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-003-US25-1005.14",
+      "REG-004-US19-1005.15"
+    ],
+    "gold_answer": "The service provider must comply with all requirements of the regulation, including providing required disclosures and ensuring no agreement with the account-holding institution, when issuing a debit card for account access."
+  },
+  {
+    "question": 10,
+    "text": "Under 12 CFR Sec 1005.15 (2019), what defines a government agency as a financial institution for electronic fund transfers of government benefits?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-004-US19-1005.15"
+    ],
+    "gold_answer": "A government agency is deemed a financial institution if it directly or indirectly issues an access device for electronic fund transfers of government benefits (excluding needs-tested benefits in state/local programs) and must comply with Regulation E requirements except as modified by this section."
+  },
+  {
+    "question": 11,
+    "text": "Under what conditions is a government agency considered a financial institution for electronic fund transfers of government benefits?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-004-US25-1005.15",
+      "REG-004-US25-1005.16"
+    ],
+    "gold_answer": "A government agency is deemed a financial institution if it issues an access device for electronic fund transfers of government benefits, excluding needs-tested benefits in state/local programs, as specified in 12 CFR §1005.15(a)(1)."
+  },
+  {
+    "question": 12,
+    "text": "What are the requirements for automated teller machine operators in the United States regarding fees for electronic fund transfers?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-004-US25-1005.16"
+    ],
+    "gold_answer": "Under 12 CFR §1005.16 (2025), automated teller machine operators in the United States must provide notice of fees for electronic fund transfers before charging consumers, as amended effective Dec. 27, 2011."
+  },
+  {
+    "question": 13,
+    "text": "Under what circumstances can a financial institution charge a fee for an overdraft transaction?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-005-US19-1005.17",
+      "REG-005-US25-1005.17"
+    ],
+    "gold_answer": "A financial institution may charge a fee for an overdraft service as defined under Regulation Z, provided the transaction does not fall under excluded categories such as lines of credit, transfers from other accounts, or specific exempt transactions."
+  },
+  {
+    "question": 14,
+    "text": "What is the opt-in requirement for U.S. financial institutions under Regulation Z regarding overdraft services?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-005-US25-1005.17"
+    ],
+    "gold_answer": "Under 12 CFR 1005.17(b)(1), U.S. financial institutions must obtain a consumer's opt-in authorization before offering overdraft services."
+  },
+  {
+    "question": 15,
+    "text": "When must financial institutions provide disclosures for prepaid accounts?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-005-US25-1005.18",
+      "REG-006-US19-1005.19"
+    ],
+    "gold_answer": "Financial institutions must provide disclosures before a consumer acquires a prepaid account, except as specified in 12 CFR §1005.18(b)(1)(ii) or (iii), and may provide them at the time the consumer receives the account if certain conditions are met."
+  },
+  {
+    "question": 16,
+    "text": "What are the requirements for prepaid account issuers in the United States regarding the internet posting of prepaid account agreements?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-006-US19-1005.19"
+    ],
+    "gold_answer": "Under 12 CFR 1005.19 (2019), prepaid account issuers in the United States must post prepaid account agreements on their websites, including fee information, and notify consumers of any substantive amendments to the agreement."
+  },
+  {
+    "question": 17,
+    "text": "What must prepaid account issuers do regarding posting prepaid account agreements online?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-006-US25-1005.19",
+      "REG-006-US25-1005.2"
+    ],
+    "gold_answer": "Prepaid account issuers must post the prepaid account agreement, including fee information, on their website in a clear and conspicuous manner. Any substantive amendment to the agreement, such as changes affecting consumer rights or obligations, must also be posted promptly."
+  },
+  {
+    "question": 18,
+    "text": "Under the 2025 CFR part 1005 regulations, what constitutes an 'accepted access device' for a consumer's account?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-006-US25-1005.2"
+    ],
+    "gold_answer": "An access device becomes an accepted access device when the consumer requests and receives, or signs, or uses (or authorizes another to use) the device to transfer money between accounts or obtain money, property, or services; requests validation of an unsolicited device; or receives a renewal or substitution of an accepted device from the financial institution or its successor (12 CFR Sec 1005.2(a)(2))."
+  },
+  {
+    "question": 19,
+    "text": "What are the key requirements for disclosing credit terms to consumers under the Truth in Lending Act?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-007-US19-1026.1",
+      "REG-007-US25-1026.1"
+    ],
+    "gold_answer": "Regulation Z requires creditors to disclose material terms and costs of credit to ensure consumers can make informed decisions, implementing the Truth in Lending Act and related statutes like the Real Estate Settlement Procedures Act and Financial Institutions Reform Act."
+  },
+  {
+    "question": 20,
+    "text": "As a business, what disclosures are required under Regulation Z for consumer credit?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-007-US25-1026.1"
+    ],
+    "gold_answer": "12 CFR Sec 1026.1 (2025) outlines the authority, purpose, and coverage of Regulation Z, requiring disclosures about credit terms and costs to promote informed consumer credit use."
+  },
+  {
+    "question": 21,
+    "text": "Under what circumstances is a creditor allowed to delay crediting a payment to a consumer's account?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-007-US25-1026.10",
+      "REG-008-US19-1026.11"
+    ],
+    "gold_answer": "A creditor may delay crediting a payment if the delay does not result in a finance or other charge, or as specified in paragraph (b) of 12 CFR § 1026.10."
+  },
+  {
+    "question": 22,
+    "text": "A creditor in the United States must refund a credit balance exceeding $1 to a consumer within seven business days of a written request. What is the regulation that outlines this obligation?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-008-US19-1026.11"
+    ],
+    "gold_answer": "12 CFR § 1026.11 (2019) | United States"
+  },
+  {
+    "question": 23,
+    "text": "What are the obligations of creditors regarding credit balances and account termination?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-008-US25-1026.11",
+      "REG-008-US25-1026.12"
+    ],
+    "gold_answer": "Creditors must credit the credit balance to the consumer's account, refund any remaining balance within seven business days upon written request, and make good faith efforts to refund remaining balances via cash, check, money order, or deposit credit within six months, unless the consumer's location cannot be traced."
+  },
+  {
+    "question": 24,
+    "text": "Under U.S. regulations, what is the maximum liability a cardholder faces for unauthorized credit card use according to 12 CFR Sec 1026.12?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-008-US25-1026.12"
+    ],
+    "gold_answer": "Under 12 CFR Sec 1026.12(b)(1)(ii), a cardholder's liability for unauthorized use of a credit card is limited to the lesser of $50 or the amount of money, property, labor, or services obtained by the unauthorized use before notification to the card issuer."
+  },
+  {
+    "question": 25,
+    "text": "What constitutes a billing error under the regulations?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-009-US19-1026.13",
+      "REG-009-US25-1026.13"
+    ],
+    "gold_answer": "A billing error is defined as a reflection on a periodic statement that meets any of the specified criteria in 12 CFR § 1026.13(a)(1)-(6)."
+  },
+  {
+    "question": 26,
+    "text": "Under the United States' 2025 regulations, what are the procedures for resolving billing errors as defined in 12 CFR Sec 1026.13?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-009-US25-1026.13"
+    ],
+    "gold_answer": "The billing error resolution procedures are outlined in 12 CFR Sec 1026.13 (2025), specifying that a billing error includes unidentifiable extensions of credit, unpaid payments, computational errors, and errors requiring clarification, with obligations for creditors to address these errors promptly."
+  },
+  {
+    "question": 27,
+    "text": "Under what circumstances can an error in disclosing the annual percentage rate not be considered a violation?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-009-US25-1026.14",
+      "REG-010-US19-1026.15"
+    ],
+    "gold_answer": "An error in disclosing the annual percentage rate is not considered a violation if it resulted from a good faith use of a calculation tool and the creditor promptly discontinued its use and notified the Bureau in writing."
+  },
+  {
+    "question": 28,
+    "text": "What is the consumer's right to rescind a credit plan with a security interest in their principal dwelling under 12 CFR Sec 1026.15?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-010-US19-1026.15"
+    ],
+    "gold_answer": "Under 12 CFR Sec 1026.15 (2019), consumers with a security interest in their principal dwelling may rescind credit plans as outlined in 125(e) and 125(f) of the Act, E-Sign Act."
+  },
+  {
+    "question": 29,
+    "text": "Under what circumstances does a consumer have the right to rescind a credit plan involving their principal dwelling?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-010-US25-1026.15",
+      "REG-010-US25-1026.16"
+    ],
+    "gold_answer": "A consumer has the right to rescind a credit plan with a security interest in their principal dwelling under 12 CFR Sec 1026.15(a)(1)(i), except when credit extensions are within previously established limits under 125(e) of the Act."
+  },
+  {
+    "question": 30,
+    "text": "Under 12 CFR §1026.16, what must creditors include in advertisements for home-equity plans when disclosing terms that require additional disclosures?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-010-US25-1026.16"
+    ],
+    "gold_answer": "The creditor must clearly and conspicuously set forth any minimum, fixed, transaction, or similar charge that is a finance charge under §1026.4, and any periodic rate expressed as an annual percentage rate under §1026.14(b) when advertising terms requiring additional disclosures for home-equity plans."
+  },
+  {
+    "question": 31,
+    "text": "Under what conditions can creditors provide disclosures in electronic form, and how should these disclosures be presented to consumers?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-011-US19-1026.17",
+      "REG-011-US25-1026.17"
+    ],
+    "gold_answer": "Creditors may provide disclosures in electronic form if they comply with the E-Sign Act's consumer consent provisions. Disclosures must be grouped together, segregated from other information, and exclude unrelated content. Specific sections allow electronic form without E-Sign Act consent under defined circumstances."
+  },
+  {
+    "question": 32,
+    "text": "Under U.S. regulations, what requirements must creditors follow when providing disclosures to consumers regarding credit transactions?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-011-US25-1026.17"
+    ],
+    "gold_answer": "Creditors in the U.S. must provide disclosures required by 12 CFR 1026.17 in writing, clearly and conspicuously, with disclosures grouped together and segregated from other information. Electronic disclosures are permitted under the E-Sign Act (15 U.S.C. 7001) unless specified otherwise. Certain sections (1026.17(g), 1026.19(b), 1026.24) allow electronic delivery without E-Sign Act consent. Disclosures must not include unrelated information and specific sections require separate documents (e.g., 1026.20(d))."
+  },
+  {
+    "question": 33,
+    "text": "What information must a creditor disclose about the amount financed in a credit transaction?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-011-US25-1026.18",
+      "REG-012-US19-1026.19"
+    ],
+    "gold_answer": "The creditor must disclose the amount financed, calculated by subtracting prepaid finance charges from the principal loan amount or cash price, then adding any non-finance charge amounts financed. This includes a written itemization of proceeds, credits, and payments made on the consumer's behalf."
+  },
+  {
+    "question": 34,
+    "text": "Under U.S. regulations, when can a creditor charge a fee for a reverse mortgage application?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-012-US19-1026.19"
+    ],
+    "gold_answer": "A creditor may charge a fee for obtaining the consumer's credit history only after the consumer has received the required disclosures, which must be provided no later than the third business day after receiving the application, per 12 CFR Sec 1026.19 (2019)."
+  },
+  {
+    "question": 35,
+    "text": "When must a creditor provide disclosures for a reverse mortgage transaction, and under what conditions can fees be charged?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-012-US25-1026.19",
+      "REG-012-US25-1026.2"
+    ],
+    "gold_answer": "A creditor must provide disclosures within three business days after receiving the consumer's written application. Fees cannot be imposed before the consumer receives the disclosures, except as specified in the exception clause allowing fees for obtaining the consumer's credit history."
+  },
+  {
+    "question": 36,
+    "text": "When did the amendments to 12 CFR § 1026.2 become effective?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-012-US25-1026.2"
+    ],
+    "gold_answer": "12 CFR § 1026.2 (2025) effective Aug. 7, 2024, and Dec. 30, 2024."
+  },
+  {
+    "question": 37,
+    "text": "What are the obligations regarding the collection of personal information from children online?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-013-US19-312.1",
+      "REG-013-US25-312.1"
+    ],
+    "gold_answer": "Online service operators must comply with the Children's Online Privacy Protection Act of 1998 by implementing policies to protect the privacy of children under 13 years old, prohibiting unfair or deceptive practices in handling their personal information."
+  },
+  {
+    "question": 38,
+    "text": "Under the United States' Children's Online Privacy Protection Act, what regulations apply to the collection of personal information from children online?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-013-US25-312.1"
+    ],
+    "gold_answer": "16 CFR Part 312 implements the Children's Online Privacy Protection Act of 1998 (15 U.S.C. 6501, et seq.) by prohibiting unfair or deceptive acts or practices in connection with the collection, use, and/or disclosure of personal information from and about children on the Internet."
+  },
+  {
+    "question": 39,
+    "text": "What is the requirement for retaining and deleting personal information collected online from children?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-013-US25-312.10",
+      "REG-014-US19-312.11"
+    ],
+    "gold_answer": "Operators must retain child data only as long as necessary for its collection purpose and delete it using reasonable measures to prevent unauthorized access or use during deletion."
+  },
+  {
+    "question": 40,
+    "text": "Under the U.S. Federal Trade Commission regulations, what is the process for industry groups to apply for a safe harbor program under 16 CFR Sec 312.11?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-014-US19-312.11"
+    ],
+    "gold_answer": "Industry groups may apply to the Commission for approval of self-regulatory program guidelines (safe harbor programs) by filing an application with the Commission's Office of the Secretary. The Commission will publish a Federal Register notice seeking public comment and issue a written determination within 180 days of the application filing. Approved programs must include annual comprehensive reviews of subject operators' compliance and ensure protections for children equivalent to or greater than those in §§ 312.2 through 312.8, and 312.10 (16 CFR Sec 312.11 (2019))."
+  },
+  {
+    "question": 41,
+    "text": "What are the requirements for an entity to establish a self-regulatory program for child protection under federal regulations?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-014-US25-312.11",
+      "REG-014-US25-312.12"
+    ],
+    "gold_answer": "An entity must submit an application to the Commission's Office of the Secretary, demonstrate that the program meets performance standards ensuring equivalent or greater protections than existing regulations, include an independent compliance assessment mechanism, and await a written determination within 180 days. Detailed descriptions and analyses of effects on children's privacy may also be required for related approvals."
+  },
+  {
+    "question": 42,
+    "text": "Under 16 CFR 312.12, what is the process for submitting a request to the Federal Register for approval of new parental consent methods?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-014-US25-312.12"
+    ],
+    "gold_answer": "An interested party must submit a written request to the Commission's Office of the Secretary with a detailed description of the proposed methods and analysis of how they meet § 312.5(b)(1). The Commission will publish the request in the Federal Register for public comment and issue a determination within 120 days."
+  },
+  {
+    "question": 43,
+    "text": "What happens if one provision of a regulation is found to be invalid?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-015-US19-312.13",
+      "REG-015-US25-312.13"
+    ],
+    "gold_answer": "If any provision is stayed or determined to be invalid, the remaining provisions shall continue in effect, as stated in CFR § 312.13."
+  },
+  {
+    "question": 44,
+    "text": "Under U.S. regulations, what happens if one provision of 16 CFR Part 312 is invalidated?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-015-US25-312.13"
+    ],
+    "gold_answer": "If any provision of 16 CFR Part 312 is stayed or determined invalid, the remaining provisions continue in effect per 16 CFR Sec 312.13 (2025)."
+  },
+  {
+    "question": 45,
+    "text": "What are the key obligations for operators handling personal information from children online?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-015-US25-312.2",
+      "REG-016-US19-312.3"
+    ],
+    "gold_answer": "Operators must not collect personal information from children through methods like prompting submission, enabling public postings, or passive tracking, and must delete such information if it's made public. They must also provide notice, obtain parental consent, and allow parents to review and control the information."
+  },
+  {
+    "question": 46,
+    "text": "Under U.S. regulations, what requirement must operators of websites directed to children meet regarding the collection of personal information from children?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-016-US19-312.3"
+    ],
+    "gold_answer": "Operators must obtain verifiable parental consent prior to collecting, using, or disclosing personal information from children, as specified in 16 CFR §312.3 (2019) §312.5."
+  },
+  {
+    "question": 47,
+    "text": "What steps must online services take when collecting personal information from children to comply with regulations?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-016-US25-312.3",
+      "REG-016-US25-312.4"
+    ],
+    "gold_answer": "Operators must provide clear notice of data collection practices, obtain verifiable parental consent, allow parents to review and opt out of data use, and avoid conditioning participation on excessive personal information disclosure."
+  },
+  {
+    "question": 48,
+    "text": "What is the operator's obligation under 16 CFR Part 312, Section 4 (2025) regarding providing notice and obtaining parental consent for collecting children's personal information?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-016-US25-312.4"
+    ],
+    "gold_answer": "The operator must provide clear, complete notice and obtain verifiable parental consent before collecting, using, or disclosing children's personal information, ensuring the notice contains no confusing or contradictory materials."
+  },
+  {
+    "question": 49,
+    "text": "What is the requirement for operators regarding the collection and use of children's personal information?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-017-US19-312.5",
+      "REG-017-US25-312.5"
+    ],
+    "gold_answer": "An operator must obtain verifiable parental consent before any collection, use, or disclosure of personal information from children, and must provide the parent the option to consent to collection and use without consenting to disclosure to third parties."
+  },
+  {
+    "question": 50,
+    "text": "Under U.S. federal regulations, what is the requirement for an operator regarding the collection of personal information from children?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-017-US25-312.5"
+    ],
+    "gold_answer": "An operator must obtain verifiable parental consent before collecting, using, or disclosing personal information from children, as specified in 16 CFR §312.5(a)(1)."
+  },
+  {
+    "question": 51,
+    "text": "What rights do parents have regarding their child's personal information collected by an online service?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-017-US25-312.6",
+      "REG-018-US19-312.7"
+    ],
+    "gold_answer": "Under 16 CFR §312.6(a)(1)-(3), operators must provide parents with a description of collected personal information, allow deletion of the child's data, and offer a secure method for parents to review the information, ensuring the parent's identity is verified and the process is not unduly burdensome."
+  },
+  {
+    "question": 52,
+    "text": "Under United States regulations, is an operator allowed to condition a child's participation in a game on collecting more personal information than necessary?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-018-US19-312.7"
+    ],
+    "gold_answer": "16 CFR Sec 312.7 (2019) prohibits operators from conditioning a child's participation in a game, prize offering, or activity on requiring disclosure of more personal information than reasonably necessary to participate."
+  },
+  {
+    "question": 53,
+    "text": "Can a company require children to provide unnecessary personal information to play a game?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-018-US25-312.7",
+      "REG-018-US25-312.8"
+    ],
+    "gold_answer": "Operators are prohibited from conditioning a child's participation in a game on collecting more personal information than is reasonably necessary under 16 CFR Sec 312.7."
+  },
+  {
+    "question": 54,
+    "text": "Under 16 CFR Sec 312.8 (2025), what must an operator do to protect children's personal information?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-018-US25-312.8"
+    ],
+    "gold_answer": "The operator must establish and maintain reasonable procedures to protect the confidentiality, security, and integrity of personal information collected from children, and ensure such information is only released to service providers and third parties capable of maintaining these protections."
+  },
+  {
+    "question": 55,
+    "text": "What standards must financial institutions follow to protect customer information?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-019-US19-314.1",
+      "REG-019-US25-314.1"
+    ],
+    "gold_answer": "Financial institutions must develop, implement, and maintain reasonable administrative, technical, and physical safeguards to protect the security, confidentiality, and integrity of all customer information, as mandated by the Gramm-Leach-Bliley Act."
+  },
+  {
+    "question": 56,
+    "text": "Which federal agency is responsible for enforcing the customer information safeguards outlined in 16 CFR Part 314?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-019-US25-314.1"
+    ],
+    "gold_answer": "The Federal Trade Commission (FTC) as specified in 16 CFR § 314.1(b)."
+  },
+  {
+    "question": 57,
+    "text": "Who qualifies as a consumer under financial services regulations when interacting with a financial institution?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-019-US25-314.2",
+      "REG-020-US19-314.3"
+    ],
+    "gold_answer": "A consumer is an individual who obtains or has obtained a financial product or service for personal, family, or household purposes, or their legal representative, as defined in 16 CFR Sec 314.2(a)(1)."
+  },
+  {
+    "question": 58,
+    "text": "What are the customer information security standards under the FTC's 16 CFR Sec 314.3 (2019)?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-020-US19-314.3"
+    ],
+    "gold_answer": "Under 16 CFR Sec 314.3 (2019), businesses must develop, implement, and maintain a comprehensive information security program with administrative, technical, and physical safeguards appropriate to their size and complexity, as outlined in the section."
+  },
+  {
+    "question": 59,
+    "text": "What are the requirements for a comprehensive information security program under customer information standards?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-020-US25-314.3",
+      "REG-020-US25-314.4"
+    ],
+    "gold_answer": "The regulation requires a comprehensive information security program with administrative, technical, and physical safeguards, as outlined in §314.4, and must achieve the objectives of ensuring security, protecting against threats, and preventing unauthorized access as specified in §314.3."
+  },
+  {
+    "question": 60,
+    "text": "Under 16 CFR Sec 314.4 (2025) in the United States, what responsibilities does a business entity have when using a service provider for their information security program?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-020-US25-314.4"
+    ],
+    "gold_answer": "The business entity must retain responsibility for compliance, designate a senior member for oversight, and require the service provider to maintain an information security program protecting the entity per 16 CFR Sec 314.4(a)(3)."
+  },
+  {
+    "question": 61,
+    "text": "What does the term 'rules and regulations' refer to according to the definitions provided?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-021-US19-240.0-1",
+      "REG-021-US25-240.0-1"
+    ],
+    "gold_answer": "The term 'rules and regulations' refers to all rules and regulations adopted by the Commission pursuant to the act, including the forms for registration and reports and the accompanying instructions thereto."
+  },
+  {
+    "question": 62,
+    "text": "Under the United States jurisdiction, what does the term 'Commission' refer to in the context of the Securities Exchange Act of 1934?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-021-US25-240.0-1"
+    ],
+    "gold_answer": "The term 'Commission' refers to the Securities and Exchange Commission, as defined in 17 CFR 240.0-1(a)(1) under the United States jurisdiction."
+  },
+  {
+    "question": 63,
+    "text": "What are the criteria for determining if a business is classified as a small entity under regulatory guidelines?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-021-US25-240.0-10",
+      "REG-022-US19-240.0-11"
+    ],
+    "gold_answer": "A small entity is defined as an issuer with total assets of $5 million or less, a broker-dealer with total capital of $500,000 or less, or an investment company as defined in § 270.0-10."
+  },
+  {
+    "question": 64,
+    "text": "What are the filing fees for acquisitions in the U.S. under 17 CFR Sec 240.0-11 (2019)?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-022-US19-240.0-11"
+    ],
+    "gold_answer": "Under 17 CFR Sec 240.0-11 (2019), filing fees for acquisitions require payment of a fee calculated as specified in paragraphs (b) through (d) of the section, with one fee per transaction and no refundable portions."
+  },
+  {
+    "question": 65,
+    "text": "When is a filing fee required for disclosure documents related to acquisitions or dispositions?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-022-US25-240.0-11",
+      "REG-022-US25-240.0-12"
+    ],
+    "gold_answer": "A filing fee is required when submitting a disclosure document related to acquisitions, dispositions, business combinations, consolidations, or similar transactions, as specified in §240.0-11(a)(1)."
+  },
+  {
+    "question": 66,
+    "text": "How do applicants in the United States submit exemptive relief applications under Section 36 of the Exchange Act?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-022-US25-240.0-12"
+    ],
+    "gold_answer": "Applications must be submitted to the Office of the Secretary of the Commission, either electronically via the Commission's website or in paper format, as specified in 17 CFR Sec 240.0-12 (2025)."
+  },
+  {
+    "question": 67,
+    "text": "What are the requirements for submitting an application for a substituted compliance order under the Exchange Act?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-023-US19-240.0-13",
+      "REG-023-US25-240.0-13"
+    ],
+    "gold_answer": "Applications must be in writing, include supporting documents, submitted to the Office of the Secretary of the Commission, and must comply with §240.0-13. Incomplete applications may be withdrawn unless justified, based on all the facts and circumstances."
+  },
+  {
+    "question": 68,
+    "text": "What is the process for a foreign financial regulatory authority to submit a substituted compliance application under U.S. regulations?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-023-US25-240.0-13"
+    ],
+    "gold_answer": "Under 17 CFR Sec 240.0-13 (2025), applications must be submitted in writing to the Office of the Secretary of the Commission, either electronically via the SEC's designated mailbox or physically, with supporting documents. Incomplete applications may be requested to be withdrawn unless justified by the applicant."
+  },
+  {
+    "question": 69,
+    "text": "What are the submission deadlines for paper documents versus electronic filings with the Commission?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-023-US25-240.0-2",
+      "REG-024-US19-240.0-3"
+    ],
+    "gold_answer": "Paper documents must be submitted from 8 a.m. to 5:30 p.m., Eastern Standard Time or Daylight Saving Time, excluding weekends and federal holidays. Electronic filings may be submitted from 6 a.m. to 10 p.m., Eastern Standard Time or Daylight Saving Time, excluding weekends and federal holidays. Filings received on weekends or holidays are considered timely if submitted on the next business day."
+  },
+  {
+    "question": 70,
+    "text": "Under the Securities Exchange Act of 1934, as amended, what is the requirement for numbering manually signed original documents filed by registrants in the United States after September 5, 1980?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-024-US19-240.0-3"
+    ],
+    "gold_answer": "Registrants in the United States must number sequentially all manually signed original documents (or one duplicate original) filed under the Securities Exchange Act of 1934, as amended, using legible notation from the facing page through the last page and any exhibits, effective after Sept 5, 1980."
+  },
+  {
+    "question": 71,
+    "text": "What are the requirements for submitting documents to the regulatory authority?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-024-US25-240.0-3",
+      "REG-024-US25-240.0-4"
+    ],
+    "gold_answer": "Documents must be filed at the principal office in Washington, DC, via delivery, mail, or other means. The filing date is the date the Commission receives them, unless the last day falls on a non-business day, in which case it is extended to the next business day. All filings must include sequential numbering on all pages and attachments."
+  },
+  {
+    "question": 72,
+    "text": "Under the U.S. Securities and Exchange Commission's regulations, what are the confidentiality requirements for information obtained by Commission officers during examinations?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-024-US25-240.0-4"
+    ],
+    "gold_answer": "Under 17 CFR 240.0-4 (2025), Commission officers and employees must keep information obtained during examinations confidential unless it becomes a public record. Disclosure requires Commission or General Counsel authorization, except as permitted by 17 CFR 203.2."
+  },
+  {
+    "question": 73,
+    "text": "What is the general rule regarding references to obsolete regulations in legal documents?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-025-US19-240.0-5",
+      "REG-025-US25-240.0-5"
+    ],
+    "gold_answer": "The rule states that references to obsolete rule designations in any rule, form, or instruction book are deemed to refer to the corresponding current rules in the existing general rules and regulations."
+  },
+  {
+    "question": 74,
+    "text": "Under U.S. regulations, what is the requirement when a rule references an obsolete designation?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-025-US25-240.0-5"
+    ],
+    "gold_answer": "Under 17 CFR §240.0-5 (effective Dec. 22, 1948), any reference to an obsolete rule designation must be interpreted as referring to the corresponding current rule in the existing general rules and regulations."
+  },
+  {
+    "question": 75,
+    "text": "Under what circumstances must an organization omit specific information in filings and provide a statement about its classification status?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-025-US25-240.0-6",
+      "REG-026-US19-240.0-8"
+    ],
+    "gold_answer": "When information is classified by an appropriate department or agency for national defense or foreign policy protection, it must be omitted from filings, with a statement indicating the classification status filed in its place."
+  },
+  {
+    "question": 76,
+    "text": "Does a broker-dealer registered pursuant to section 15(b) of the Act need to comply with prohibitions on acts, practices, or courses of business even if they do not use the mails or interstate commerce?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-026-US19-240.0-8"
+    ],
+    "gold_answer": "Yes, per 17 CFR Sec 240.0-8 (2019), any prohibition under the Act applying to persons using mails or interstate commerce also applies to broker-dealers registered under section 15(b), regardless of mail/commerce use. This rule became effective Sept. 3, 1964."
+  },
+  {
+    "question": 77,
+    "text": "If a rule prohibits certain actions when using interstate commerce, does it automatically apply to registered broker-dealers even if they don't use those channels?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-026-US25-240.0-8",
+      "REG-026-US25-240.0-9"
+    ],
+    "gold_answer": "Yes, per 17 CFR Sec 240.0-8, any rule prohibiting acts via interstate commerce also applies to registered broker-dealers and their agents regardless of whether they use such channels."
+  },
+  {
+    "question": 78,
+    "text": "What are the payment methods for filing fees under U.S. regulations effective Dec. 9, 2021?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-026-US25-240.0-9"
+    ],
+    "gold_answer": "Filing fees must be paid by wire transfer, debit card, credit card, or via the Automated Clearing House Network, as specified in 17 CFR Sec 240.0-9."
+  },
+  {
+    "question": 79,
+    "text": "Which products are included under the FDA's clinical investigation regulations?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-027-US19-50.1",
+      "REG-027-US25-50.1"
+    ],
+    "gold_answer": "The regulations apply to clinical investigations involving foods (including dietary supplements with nutrient or health claims), infant formulas, food and color additives, drugs for human use, medical devices for human use, biological products for human use, and electronic products regulated by the FDA."
+  },
+  {
+    "question": 80,
+    "text": "Under the FDA's regulations effective May 30, 1980, which entities are subject to the scope of 21 CFR Part 50?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-027-US25-50.1"
+    ],
+    "gold_answer": "21 CFR Part 50.1 applies to clinical investigations involving foods, dietary supplements, infant formulas, food and color additives, drugs for human use, medical devices for human use, biological products for human use, and electronic products regulated by the FDA under sections 505(i) and 520(g) of the Federal Food, Drug, and Cosmetic Act, effective May 30, 1980."
+  },
+  {
+    "question": 81,
+    "text": "Under what conditions is informed consent required for involving a human subject in research?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-027-US25-50.20",
+      "REG-028-US19-50.23"
+    ],
+    "gold_answer": "Informed consent is required when an investigator intends to involve a human subject in research, except as specified in §§ 50.22, 50.23, and 50.24. The consent must be legally effective, provide the subject sufficient opportunity to consider participation, minimize coercion, and exclude any exculpatory language waiving legal rights or releasing parties from negligence liability."
+  },
+  {
+    "question": 82,
+    "text": "Under the armed forces jurisdiction, under what circumstances is informed consent not required for military personnel receiving a test article during a life-threatening situation?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-028-US19-50.23"
+    ],
+    "gold_answer": "Under 21 CFR §50.23 (2019), informed consent is not required for military personnel in the armed forces if: (1) they face a life-threatening situation; (2) consent cannot be obtained due to communication issues or legal incapacity; (3) time is insufficient to get consent from a legal representative; and (4) no alternative therapy exists. Additionally, if immediate use is needed and time is insufficient for prior certification, the investigator's determination may be used."
+  },
+  {
+    "question": 83,
+    "text": "Under what circumstances can informed consent be waived for emergency medical interventions involving human subjects?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-028-US25-50.23",
+      "REG-028-US25-50.24"
+    ],
+    "gold_answer": "Informed consent may be waived if the subject is in a life-threatening situation, available treatments are unproven or unsatisfactory, and obtaining consent is not feasible due to medical condition or urgency, as determined by an IRB with physician concurrence under emergency research exceptions."
+  },
+  {
+    "question": 84,
+    "text": "Under the United States regulations, under what circumstances can an IRB approve emergency research without informed consent?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-028-US25-50.24"
+    ],
+    "gold_answer": "21 CFR § 50.24 (2025) allows IRB approval without informed consent when human subjects are in a life-threatening situation, available treatments are unproven/unsatisfactory, and obtaining consent is not feasible due to medical condition, urgency of intervention, or lack of reasonable alternatives."
+  },
+  {
+    "question": 85,
+    "text": "What are the essential elements that must be included in obtaining informed consent for a research study?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-029-US19-50.25",
+      "REG-029-US25-50.25"
+    ],
+    "gold_answer": "The essential elements include: (1) a statement that the study involves research, its purposes, duration, procedures, and experimental aspects; (2) description of foreseeable risks or discomforts; (3) description of potential benefits; (4) disclosure of alternative procedures or treatments; (5) statement about confidentiality and FDA record inspection; and (6) for more than minimal risk, explanation of compensation and medical treatments available for injuries."
+  },
+  {
+    "question": 86,
+    "text": "Under Federal regulations, what information must be provided to clinical trial subjects regarding the research they are participating in?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-029-US25-50.25"
+    ],
+    "gold_answer": "The elements of informed consent under 21 CFR 50.25 (2025) include: (1) a statement that the study involves research, its purposes, duration, procedures, and experimental procedures; (2) description of risks and discomforts; (3) benefits to the subject or others; (4) disclosure of alternative procedures; (5) confidentiality of records; and (6) compensation and medical treatments for injuries in case of more than minimal risk."
+  },
+  {
+    "question": 87,
+    "text": "What are the requirements for documenting informed consent in a research study?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-029-US25-50.27",
+      "REG-030-US19-50.3"
+    ],
+    "gold_answer": "According to 21 CFR § 50.27, informed consent must be documented using a written form approved by the IRB, signed and dated by the subject or their legally authorized representative. The form must either fully detail the elements of informed consent or use a short form with an approved oral summary, witnessed by a third party, and signed by the subject or representative."
+  },
+  {
+    "question": 88,
+    "text": "Under the United States regulatory framework, what types of applications are considered 'applications for research or marketing permit' under 21 CFR § 50.3?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-030-US19-50.3"
+    ],
+    "gold_answer": "The applications include: (1) color additive petitions, (2) food additive petitions, (3) data on substances generally recognized as safe, (4) data on interim food additives, (5) data on unavoidable contaminants, (6) investigational new drug applications, and (7) other specified submissions as defined in 21 CFR § 50.3(b) (Document A)."
+  },
+  {
+    "question": 89,
+    "text": "What are the requirements for submitting data to demonstrate the safety of a substance for use in food?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-030-US25-50.3",
+      "REG-030-US25-50.50"
+    ],
+    "gold_answer": "Data and information about a substance must be submitted as part of the procedures for establishing that the substance is generally recognized as safe for use, as described in §§ 170.30 and 570.30 (21 CFR 50.3)."
+  },
+  {
+    "question": 90,
+    "text": "What are the requirements for IRBs when reviewing clinical investigations involving children under 21 CFR Subpart D?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-030-US25-50.50"
+    ],
+    "gold_answer": "Each IRB must review clinical investigations involving children as subjects covered by this subpart D and approve only those that satisfy the criteria in § 50.51, § 50.52, or § 50.53 and meet all other applicable sections of this subpart D."
+  },
+  {
+    "question": 91,
+    "text": "Under what conditions can children participate in clinical investigations involving minimal risk?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-031-US19-50.51",
+      "REG-031-US25-50.51"
+    ],
+    "gold_answer": "Children may participate if the IRB determines no greater than minimal risk is presented and adequate provisions for their assent and parental permission are in place."
+  },
+  {
+    "question": 92,
+    "text": "Under 21 CFR §50.51 (2025), what are the requirements for involving children in clinical investigations that present no greater than minimal risk?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-031-US25-50.51"
+    ],
+    "gold_answer": "The IRB must find: (a) No greater than minimal risk to children is presented; and (b) Adequate provisions are made for soliciting the assent of the children and the permission of their parents or guardians as set forth in § 50.55. This is specified in 21 CFR §50.51 (2025) effective Feb. 26, 2013."
+  },
+  {
+    "question": 93,
+    "text": "Under what conditions can children be included as subjects in clinical investigations that involve greater than minimal risk but offer a prospect of direct benefit to individual subjects?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-031-US25-50.52",
+      "REG-032-US19-50.53"
+    ],
+    "gold_answer": "Children may be included if the IRB finds: (1) the risk is justified by the anticipated benefit; (2) the benefit-to-risk ratio is at least as favorable as available alternatives; and (3) adequate provisions are made for obtaining children's assent and parental/guardian permission, as specified in § 50.55."
+  },
+  {
+    "question": 94,
+    "text": "Under 21 CFR Sec 50.53 (2019), what requirements must an IRB fulfill when considering clinical investigations involving children that present more than minimal risk but no prospect of direct benefit?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-032-US19-50.53"
+    ],
+    "gold_answer": "The IRB must find: (a) the risk is a minor increase over minimal risk; (b) the intervention is commensurate with the subjects' actual or expected situations; (c) it yields vital generalizable knowledge; and (d) adequate provisions are made for soliciting assent, as per 21 CFR Sec 50.53 (2019)."
+  },
+  {
+    "question": 95,
+    "text": "Under what conditions can a clinical study involving children proceed if there's no direct benefit to the participants?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-032-US25-50.53",
+      "REG-032-US25-50.54"
+    ],
+    "gold_answer": "The IRB must find either (1) the risk is a minor increase over minimal risk and the study yields generalizable knowledge about the children's condition (21 CFR § 50.53), or (2) the study presents a reasonable opportunity to address a serious health issue for children and the Commissioner of Food and Drugs approves after expert review (21 CFR § 50.54)."
+  },
+  {
+    "question": 96,
+    "text": "What must the Commissioner of Food and Drugs do when an IRB determines a clinical investigation involving children does not meet the requirements of § 50.51, § 50.52, or § 50.53?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-032-US25-50.54"
+    ],
+    "gold_answer": "The Commissioner of Food and Drugs must consult a panel of experts, allow public review and comment, and determine either that the investigation satisfies § 50.51, § 50.52, or § 50.53, or that it presents a reasonable opportunity to address a serious problem affecting children's health or welfare, as outlined in 21 CFR § 50.54 (2025)."
+  },
+  {
+    "question": 97,
+    "text": "What are the requirements for the principal display panel on food packaging regarding size and information placement?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-033-US19-101.1",
+      "REG-033-US25-101.1"
+    ],
+    "gold_answer": "The principal display panel must be large enough to accommodate all mandatory label information with clarity and conspicuousness, without obscuring design elements. The area is calculated as height times width for rectangular packages and similarly for cylindrical packages."
+  },
+  {
+    "question": 98,
+    "text": "For food manufacturers in the United States, what is the method for calculating the area of the principal display panel for a rectangular package under 21 CFR §101.1?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-033-US25-101.1"
+    ],
+    "gold_answer": "The area of the principal display panel for a rectangular package is calculated as the product of the height times the width of the side that is considered the principal display panel, as specified in 21 CFR §101.1(a)."
+  },
+  {
+    "question": 99,
+    "text": "What must restaurants do when they make nutrient content or health claims on their food labels?",
+    "query_type": "ambiguous",
+    "expected_doc_ids": [
+      "REG-033-US25-101.10",
+      "REG-034-US19-101.100"
+    ],
+    "gold_answer": "Restaurants must provide nutrition labeling upon request for any food with nutrient content claims or health claims, as required by the regulation."
+  },
+  {
+    "question": 100,
+    "text": "Under 21 CFR Sec 101.100 (2019), what are the labeling exemptions for a retail establishment in the United States?",
+    "query_type": "scoped",
+    "expected_doc_ids": [
+      "REG-034-US19-101.100"
+    ],
+    "gold_answer": "Document A (21 CFR Sec 101.100 (2019)) states that retail establishments in the United States are exempt from labeling requirements for food received in bulk containers, provided ingredient information is clearly displayed and the bulk container's labeling is visible to purchasers."
+  }
+]

@@ -1,0 +1,4 @@
+psycopg
+openai
+pgvector
+sentence-transformers
